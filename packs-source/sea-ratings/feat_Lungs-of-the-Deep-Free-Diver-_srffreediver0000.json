@@ -1,0 +1,76 @@
+{
+  "_id": "srffreediver0000",
+  "name": "Lungs of the Deep (Free-Diver)",
+  "type": "feat",
+  "img": "icons/svg/down.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>The surface is only the lid of the world. You go beneath it — for pearls, salvage, the fouled line, the thing everyone gave up as lost.</em></p>\n<p>You can hold your breath for up to 15 minutes. You have advantage on Strength (Athletics) checks to swim against currents or hazards, and you suffer no penalty to vision in murky or dim water within 30 feet. You can reach depths others must turn back from, and recover an object up to your carrying capacity from the seabed in a single descent. In place of a tool proficiency, you have a swimming speed equal to your walking speed.</p>\n<p><strong>Signature kit:</strong> A weighted diving-stone and line, a wrist-cord knife, a bone nose-clip, and a string of small pearls you keep but will not sell.</p>\n<p><strong>Voyage Mark:</strong> <em>You came up once with something you've never told anyone about — and you've been diving deeper ever since.</em></p>\n<p class=\"notes\"><em>Sea Rating (Free-Diver — Pearl-Diver), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Free-Diver",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [
+    {
+      "_id": "srefreediver0000",
+      "name": "Free-Diver — Swimmer",
+      "icon": "icons/svg/down.svg",
+      "img": "icons/svg/down.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 4,
+          "value": "30",
+          "priority": 20
+        }
+      ],
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null
+      },
+      "description": "Swimming speed equal to walking speed (upgrade to 30 ft; adjust for other walking speeds).",
+      "origin": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "flags": {},
+      "_key": "!items.effects!srffreediver0000.srefreediver0000"
+    }
+  ],
+  "folder": null,
+  "sort": 700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srffreediver0000"
+}

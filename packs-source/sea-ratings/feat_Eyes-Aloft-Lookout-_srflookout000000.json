@@ -1,0 +1,47 @@
+{
+  "_id": "srflookout000000",
+  "name": "Eyes Aloft (Lookout)",
+  "type": "feat",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>The whole ship trusts your eyes. From the masthead you see trouble long before it arrives — and with a sounding-line you find the reef before the hull does.</em></p>\n<p>While keeping watch at sea, you spot approaching ships, land, reefs, weather, and large creatures well before they enter ordinary view, and you ignore the penalties to Wisdom (Perception) from long distance and light obscurement. You and any vessel you watch over cannot be surprised by anything crossing open water while you are on watch. By reading water color, the break of the swell, and the cast of the lead, you detect hidden reefs, shoals, and sudden depth changes before the hull finds them.</p>\n<p><strong>Signature kit:</strong> A sighting long-glass, a fathom-knotted sounding-line, and a watch-horn.</p>\n<p><strong>Voyage Mark:</strong> <em>You saw the thing on the horizon everyone swore wasn't there — and it's cost you sleep ever since.</em></p>\n<p class=\"notes\"><em>Sea Rating (Lookout — Sounder & Mastwatch), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Lookout",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srflookout000000"
+}

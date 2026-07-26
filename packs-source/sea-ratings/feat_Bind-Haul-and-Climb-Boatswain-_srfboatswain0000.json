@@ -1,0 +1,47 @@
+{
+  "_id": "srfboatswain0000",
+  "name": "Bind, Haul, and Climb (Boatswain)",
+  "type": "feat",
+  "img": "icons/svg/net.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>The ship is rope, canvas, and discipline — and all three answer to you.</em></p>\n<p>Your knots hold: a creature you bind or cargo you secure comes undone only by your leave or a hard check (DC 8 + your proficiency bonus + your Strength or Dexterity modifier), and creatures attempting to escape your bindings do so with disadvantage. You climb rigging, ropes, and netting at full speed without a check. With a crew and the right tackle, you can rig blocks and lines to lift or shift loads far beyond one person's strength.</p>\n<p><strong>Signature kit:</strong> A marlinspike, fifty feet of fine cord, a bosun's whistle, and a palm-and-needle for mending canvas.</p>\n<p><strong>Voyage Mark:</strong> <em>You can put a whole watch back to work with one look and the right two words.</em></p>\n<p class=\"notes\"><em>Sea Rating (Boatswain — Rigger & Sailmaster), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Boatswain",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srfboatswain0000"
+}

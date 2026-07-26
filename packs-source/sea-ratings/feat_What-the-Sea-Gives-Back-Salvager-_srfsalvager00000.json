@@ -1,0 +1,47 @@
+{
+  "_id": "srfsalvager00000",
+  "name": "What the Sea Gives Back (Salvager)",
+  "type": "feat",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>The sea takes, and the sea gives back — to those who know where to look.</em></p>\n<p>You appraise waterlogged or drowned goods at a glance, knowing roughly what they will fetch and who would buy them. In a wreck or a hoard, you find the valuable thing quickly. You know the sea-law and superstition of salvage claims well enough to argue a share or avoid a curse. And you have an instinct for unstable wreckage — sensing, before anyone else, when a wreck or flooded structure is about to shift, flood, or collapse.</p>\n<p><strong>Signature kit:</strong> Thieves' tools, a pry-bar, a grappling hook and line, a jeweler's loupe, and a tally-book of salvage claims.</p>\n<p><strong>Voyage Mark:</strong> <em>You've taken coin off the dead and slept fine — but there's one wreck you'll never go back to, and you won't say why.</em></p>\n<p class=\"notes\"><em>Sea Rating (Salvager — Wrecker), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Salvager",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srfsalvager00000"
+}

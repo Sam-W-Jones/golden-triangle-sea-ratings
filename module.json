@@ -1,0 +1,23 @@
+{
+  "id": "golden-triangle-sea-ratings",
+  "title": "The Golden Triangle — Sea Ratings",
+  "description": "Nine seafaring specialty backgrounds (Sea Ratings) for the Golden Triangle setting: Wayfinder, Lookout, Helmsman, Free-Diver, Boatswain, Boatwright, Tidewarden, Reef-Provisioner, and Salvager. Each grants its feature and tool proficiency automatically via advancement data. Content only — pairs with, but does not require, the Genesis character creator.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Sam-W-Jones" }],
+  "compatibility": { "minimum": "11", "verified": "12" },
+  "relationships": {
+    "systems": [{ "id": "dnd5e", "type": "system", "compatibility": {} }]
+  },
+  "packs": [
+    {
+      "name": "sea-ratings",
+      "label": "Sea Ratings (Golden Triangle)",
+      "path": "packs/sea-ratings",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/Sam-W-Jones/golden-triangle-sea-ratings/main/module.json",
+  "download": "https://github.com/Sam-W-Jones/golden-triangle-sea-ratings/releases/download/1.0.0/module.zip"
+}

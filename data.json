@@ -1,0 +1,134 @@
+[
+  {
+    "id": "wayfinder",
+    "name": "Wayfinder",
+    "role": "Star-Navigator",
+    "img": "icons/svg/sun.svg",
+    "tool": {
+      "key": "navg",
+      "label": "Navigator's tools"
+    },
+    "teaser": "You hold the roads of the sea in your head — the star-paths of Fetuariki, the set of the currents, the shape a swell takes a day before its storm.",
+    "fname": "Read the Sky and the Sea",
+    "feature": "Whenever you can see the sky or feel the open swell, you know your true heading and rough position; you and any vessel you guide are never lost under open sky, and you can estimate the time to the nearest charted landfall. Sealed under fog, you can still navigate by current and swell with a Wisdom (Survival) check. Once per day you may recall a memorized star-path to a place you have personally sailed, granting your vessel advantage on navigation checks for that leg.",
+    "equip": "A knotted-cord stick-chart of waters you have sailed, a pierced star-glass, and a pouch of current-marked shells.",
+    "mark": "You're the crewmate the captain wakes when the stars go out."
+  },
+  {
+    "id": "lookout",
+    "name": "Lookout",
+    "role": "Sounder & Mastwatch",
+    "img": "icons/svg/eye.svg",
+    "tool": {
+      "key": "cartographer",
+      "label": "Cartographer's tools"
+    },
+    "teaser": "The whole ship trusts your eyes. From the masthead you see trouble long before it arrives — and with a sounding-line you find the reef before the hull does.",
+    "fname": "Eyes Aloft",
+    "feature": "While keeping watch at sea, you spot approaching ships, land, reefs, weather, and large creatures well before they enter ordinary view, and you ignore the penalties to Wisdom (Perception) from long distance and light obscurement. You and any vessel you watch over cannot be surprised by anything crossing open water while you are on watch. By reading water color, the break of the swell, and the cast of the lead, you detect hidden reefs, shoals, and sudden depth changes before the hull finds them.",
+    "equip": "A sighting long-glass, a fathom-knotted sounding-line, and a watch-horn.",
+    "mark": "You saw the thing on the horizon everyone swore wasn't there — and it's cost you sleep ever since."
+  },
+  {
+    "id": "helmsman",
+    "name": "Helmsman",
+    "role": "Reef-Runner",
+    "img": "icons/svg/direction.svg",
+    "tool": {
+      "key": "navg",
+      "label": "Navigator's tools"
+    },
+    "teaser": "Anyone can steer in open water. You steer where others wreck — through coral teeth, narrows, surf, and the heart of the squall.",
+    "fname": "Hand on the Oar",
+    "feature": "You have advantage on checks to steer or maneuver a vessel through hazardous water — reefs, surf, narrows, ice, or storm. Once per scene, when you or a vessel you are personally helming fails such a check, you may choose to succeed instead. When a vessel you helm would take collision or grounding damage that you partly steered out of, that damage is halved.",
+    "equip": "A sharkskin-wrapped steering-oar grip, and a luck-charm you tie to the tiller.",
+    "mark": "You've run a hull through a gap others swore was solid coral — and you'd do it again, faster."
+  },
+  {
+    "id": "freediver",
+    "name": "Free-Diver",
+    "role": "Pearl-Diver",
+    "img": "icons/svg/down.svg",
+    "swim": true,
+    "teaser": "The surface is only the lid of the world. You go beneath it — for pearls, salvage, the fouled line, the thing everyone gave up as lost.",
+    "fname": "Lungs of the Deep",
+    "feature": "You can hold your breath for up to 15 minutes. You have advantage on Strength (Athletics) checks to swim against currents or hazards, and you suffer no penalty to vision in murky or dim water within 30 feet. You can reach depths others must turn back from, and recover an object up to your carrying capacity from the seabed in a single descent. In place of a tool proficiency, you have a swimming speed equal to your walking speed.",
+    "equip": "A weighted diving-stone and line, a wrist-cord knife, a bone nose-clip, and a string of small pearls you keep but will not sell.",
+    "mark": "You came up once with something you've never told anyone about — and you've been diving deeper ever since."
+  },
+  {
+    "id": "boatswain",
+    "name": "Boatswain",
+    "role": "Rigger & Sailmaster",
+    "img": "icons/svg/net.svg",
+    "tool": {
+      "key": "weaver",
+      "label": "Weaver's tools (sail- and rope-work)"
+    },
+    "teaser": "The ship is rope, canvas, and discipline — and all three answer to you.",
+    "fname": "Bind, Haul, and Climb",
+    "feature": "Your knots hold: a creature you bind or cargo you secure comes undone only by your leave or a hard check (DC 8 + your proficiency bonus + your Strength or Dexterity modifier), and creatures attempting to escape your bindings do so with disadvantage. You climb rigging, ropes, and netting at full speed without a check. With a crew and the right tackle, you can rig blocks and lines to lift or shift loads far beyond one person's strength.",
+    "equip": "A marlinspike, fifty feet of fine cord, a bosun's whistle, and a palm-and-needle for mending canvas.",
+    "mark": "You can put a whole watch back to work with one look and the right two words."
+  },
+  {
+    "id": "boatwright",
+    "name": "Boatwright",
+    "role": "Shipwright",
+    "img": "icons/svg/obelisk.svg",
+    "tool": {
+      "key": "carpenter",
+      "label": "Carpenter's tools"
+    },
+    "teaser": "You know a hull the way a healer knows a body — every joint, every strain, every place the sea is working to come in.",
+    "fname": "Keep Her Afloat",
+    "feature": "Given an hour and materials, you can repair a damaged vessel or seal a hull breach well enough to stop a sinking. A short inspection tells you a vessel's seaworthiness, age, make, and hidden damage. Given a day and salvage, you can build a serviceable raft or small boat from wreckage. In a pinch, you can jury-rig a critical repair at sea with a successful tools check.",
+    "equip": "A set of carpenter's tools, a caulking iron, and a billet of seasoned wood you swear came from a lucky hull.",
+    "mark": "You have a name for every ship you've sailed, and you grieve the ones that went down like kin."
+  },
+  {
+    "id": "tidewarden",
+    "name": "Tidewarden",
+    "role": "Sea-Priest & Stormreader",
+    "img": "icons/svg/temple.svg",
+    "tool": {
+      "key": "herb",
+      "label": "Herbalism kit (remedies, charms, and offering-herbs)"
+    },
+    "teaser": "The sea is watched, and you watch back — reading omens, keeping the rites that buy safe passage, feeling the great powers before they show themselves.",
+    "fname": "Read the Omens",
+    "feature": "You can reliably predict the coming day's weather. You sense when a Divine Beast or the Drowned draw near — a direction, a nearness, a wrongness in the water — before others take warning, at the GM's discretion. You know the customary rites, offerings, and taboos for safe passage, and the people of the sea recognize your office and mostly heed your call to observe the proper forms.",
+    "equip": "Divining-bones or knotted prayer-cords, a vial of consecrated seawater, and a small carved icon of a Beast or an ancestor.",
+    "mark": "You once refused to sail on a calm, clear morning — and the crew that mocked you didn't come home."
+  },
+  {
+    "id": "provisioner",
+    "name": "Reef-Provisioner",
+    "role": "Forager & Sea-Cook",
+    "img": "icons/svg/tankard.svg",
+    "tool": {
+      "key": "cook",
+      "label": "Cook's utensils (plus fishing tackle in your kit)"
+    },
+    "teaser": "A voyage is won or lost on full bellies and fresh water, and you are the one who finds them.",
+    "fname": "The Sea Provides",
+    "feature": "At sea or on any shore or reef, you reliably gather enough food and fresh water to sustain a small crew each day under normal conditions, with no foraging failure. You identify edible versus poisonous sea life on sight and preserve a catch so rations keep. Once per day, a hot meal you prepare during a short rest restores additional hit points equal to your proficiency bonus to each ally who eats it.",
+    "equip": "A set of cook's utensils, fishing tackle, a water-gourd, and a folio of which reef-things bite back.",
+    "mark": "You've kept a doomed crew alive three days past where the rations ended, and never let them see you worry."
+  },
+  {
+    "id": "salvager",
+    "name": "Salvager",
+    "role": "Wrecker",
+    "img": "icons/svg/chest.svg",
+    "tool": {
+      "key": "thief",
+      "label": "Thieves' tools"
+    },
+    "teaser": "The sea takes, and the sea gives back — to those who know where to look.",
+    "fname": "What the Sea Gives Back",
+    "feature": "You appraise waterlogged or drowned goods at a glance, knowing roughly what they will fetch and who would buy them. In a wreck or a hoard, you find the valuable thing quickly. You know the sea-law and superstition of salvage claims well enough to argue a share or avoid a curse. And you have an instinct for unstable wreckage — sensing, before anyone else, when a wreck or flooded structure is about to shift, flood, or collapse.",
+    "equip": "Thieves' tools, a pry-bar, a grappling hook and line, a jeweler's loupe, and a tally-book of salvage claims.",
+    "mark": "You've taken coin off the dead and slept fine — but there's one wreck you'll never go back to, and you won't say why."
+  }
+]

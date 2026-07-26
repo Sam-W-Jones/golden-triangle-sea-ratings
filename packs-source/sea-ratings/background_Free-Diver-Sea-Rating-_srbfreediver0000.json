@@ -1,0 +1,55 @@
+{
+  "_id": "srbfreediver0000",
+  "name": "Free-Diver (Sea Rating)",
+  "type": "background",
+  "img": "icons/svg/down.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>The surface is only the lid of the world. You go beneath it — for pearls, salvage, the fouled line, the thing everyone gave up as lost.</em></p>\n<p><strong>Special:</strong> You gain a swimming speed equal to your walking speed (in place of a tool proficiency).</p>\n<p><strong>Equipment:</strong> A weighted diving-stone and line, a wrist-cord knife, a bone nose-clip, and a string of small pearls you keep but will not sell.</p>\n<h3>Feature: Lungs of the Deep</h3>\n<p>You can hold your breath for up to 15 minutes. You have advantage on Strength (Athletics) checks to swim against currents or hazards, and you suffer no penalty to vision in murky or dim water within 30 feet. You can reach depths others must turn back from, and recover an object up to your carrying capacity from the seabed in a single descent. In place of a tool proficiency, you have a swimming speed equal to your walking speed.</p>\n<p><strong>Voyage Mark:</strong> <em>You came up once with something you've never told anyone about — and you've been diving deeper ever since.</em></p>\n<p class=\"notes\"><em>A Sea Rating — the rated craft a mariner of the Golden Triangle brings to a crew. Design note: a Sea Rating grants its feature and one tool proficiency only (no bonus skills); at most tables it is taken alongside a standard background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "identifier": "sea-rating-freediver",
+    "advancement": [
+      {
+        "_id": "adgfreediver0000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.golden-triangle-sea-ratings.sea-ratings.Item.srffreediver0000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Rating Feature",
+        "icon": "",
+        "classRestriction": ""
+      }
+    ],
+    "startingEquipment": [],
+    "wealth": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srbfreediver0000"
+}
