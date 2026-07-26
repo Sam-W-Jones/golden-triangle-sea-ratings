@@ -1,0 +1,74 @@
+{
+  "_id": "srbprovisioner00",
+  "name": "Reef-Provisioner (Sea Rating)",
+  "type": "background",
+  "img": "icons/svg/tankard.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>A voyage is won or lost on full bellies and fresh water, and you are the one who finds them.</em></p>\n<p><strong>Tool Proficiencies:</strong> Cook's utensils (plus fishing tackle in your kit)</p>\n<p><strong>Equipment:</strong> A set of cook's utensils, fishing tackle, a water-gourd, and a folio of which reef-things bite back.</p>\n<h3>Feature: The Sea Provides</h3>\n<p>At sea or on any shore or reef, you reliably gather enough food and fresh water to sustain a small crew each day under normal conditions, with no foraging failure. You identify edible versus poisonous sea life on sight and preserve a catch so rations keep. Once per day, a hot meal you prepare during a short rest restores additional hit points equal to your proficiency bonus to each ally who eats it.</p>\n<p><strong>Voyage Mark:</strong> <em>You've kept a doomed crew alive three days past where the rations ended, and never let them see you worry.</em></p>\n<p class=\"notes\"><em>A Sea Rating — the rated craft a mariner of the Golden Triangle brings to a crew. Design note: a Sea Rating grants its feature and one tool proficiency only (no bonus skills); at most tables it is taken alongside a standard background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "identifier": "sea-rating-provisioner",
+    "advancement": [
+      {
+        "_id": "adgprovisioner00",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.golden-triangle-sea-ratings.sea-ratings.Item.srfprovisioner00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Rating Feature",
+        "icon": "",
+        "classRestriction": ""
+      },
+      {
+        "_id": "adtprovisioner00",
+        "type": "Trait",
+        "configuration": {
+          "grants": [
+            "tool:cook"
+          ],
+          "choices": [],
+          "allowReplacements": false,
+          "mode": "default"
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": "Tool Proficiency",
+        "icon": "",
+        "classRestriction": ""
+      }
+    ],
+    "startingEquipment": [],
+    "wealth": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srbprovisioner00"
+}

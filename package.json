@@ -1,0 +1,12 @@
+{
+  "name": "golden-triangle-sea-ratings",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build tooling for the Sea Ratings Foundry compendium",
+  "scripts": {
+    "build": "node build-docs.js && node addkeys.js && node compile.js"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.0"
+  }
+}

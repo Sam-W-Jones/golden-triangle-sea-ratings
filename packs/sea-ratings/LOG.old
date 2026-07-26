@@ -1,0 +1,5 @@
+2026/07/21-18:22:02.046830 7f350effd6c0 Delete type=3 #1
+2026/07/21-18:22:02.053111 7f350dffb6c0 Level-0 table #5: started
+2026/07/21-18:22:02.056751 7f350dffb6c0 Level-0 table #5: 21043 bytes OK
+2026/07/21-18:22:02.058109 7f350dffb6c0 Delete type=0 #3
+2026/07/21-18:22:02.058161 7f350dffb6c0 Manual compaction at level-0 from '!items!srbboatswain0000' @ 72057594037927935 : 1 .. '!items.effects!srffreediver0000.srefreediver0000' @ 0 : 0; will stop at (end)

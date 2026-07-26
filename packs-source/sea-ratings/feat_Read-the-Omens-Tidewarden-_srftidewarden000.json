@@ -1,0 +1,47 @@
+{
+  "_id": "srftidewarden000",
+  "name": "Read the Omens (Tidewarden)",
+  "type": "feat",
+  "img": "icons/svg/temple.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>The sea is watched, and you watch back — reading omens, keeping the rites that buy safe passage, feeling the great powers before they show themselves.</em></p>\n<p>You can reliably predict the coming day's weather. You sense when a Divine Beast or the Drowned draw near — a direction, a nearness, a wrongness in the water — before others take warning, at the GM's discretion. You know the customary rites, offerings, and taboos for safe passage, and the people of the sea recognize your office and mostly heed your call to observe the proper forms.</p>\n<p><strong>Signature kit:</strong> Divining-bones or knotted prayer-cords, a vial of consecrated seawater, and a small carved icon of a Beast or an ancestor.</p>\n<p><strong>Voyage Mark:</strong> <em>You once refused to sail on a calm, clear morning — and the crew that mocked you didn't come home.</em></p>\n<p class=\"notes\"><em>Sea Rating (Tidewarden — Sea-Priest & Stormreader), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Tidewarden",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srftidewarden000"
+}

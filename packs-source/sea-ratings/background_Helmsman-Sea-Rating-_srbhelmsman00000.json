@@ -1,0 +1,74 @@
+{
+  "_id": "srbhelmsman00000",
+  "name": "Helmsman (Sea Rating)",
+  "type": "background",
+  "img": "icons/svg/direction.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>Anyone can steer in open water. You steer where others wreck — through coral teeth, narrows, surf, and the heart of the squall.</em></p>\n<p><strong>Tool Proficiencies:</strong> Navigator's tools</p>\n<p><strong>Equipment:</strong> A sharkskin-wrapped steering-oar grip, and a luck-charm you tie to the tiller.</p>\n<h3>Feature: Hand on the Oar</h3>\n<p>You have advantage on checks to steer or maneuver a vessel through hazardous water — reefs, surf, narrows, ice, or storm. Once per scene, when you or a vessel you are personally helming fails such a check, you may choose to succeed instead. When a vessel you helm would take collision or grounding damage that you partly steered out of, that damage is halved.</p>\n<p><strong>Voyage Mark:</strong> <em>You've run a hull through a gap others swore was solid coral — and you'd do it again, faster.</em></p>\n<p class=\"notes\"><em>A Sea Rating — the rated craft a mariner of the Golden Triangle brings to a crew. Design note: a Sea Rating grants its feature and one tool proficiency only (no bonus skills); at most tables it is taken alongside a standard background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "identifier": "sea-rating-helmsman",
+    "advancement": [
+      {
+        "_id": "adghelmsman00000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.golden-triangle-sea-ratings.sea-ratings.Item.srfhelmsman00000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Rating Feature",
+        "icon": "",
+        "classRestriction": ""
+      },
+      {
+        "_id": "adthelmsman00000",
+        "type": "Trait",
+        "configuration": {
+          "grants": [
+            "tool:navg"
+          ],
+          "choices": [],
+          "allowReplacements": false,
+          "mode": "default"
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": "Tool Proficiency",
+        "icon": "",
+        "classRestriction": ""
+      }
+    ],
+    "startingEquipment": [],
+    "wealth": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srbhelmsman00000"
+}

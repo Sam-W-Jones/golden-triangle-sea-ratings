@@ -1,0 +1,47 @@
+{
+  "_id": "srfwayfinder0000",
+  "name": "Read the Sky and the Sea (Wayfinder)",
+  "type": "feat",
+  "img": "icons/svg/sun.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>You hold the roads of the sea in your head — the star-paths of Fetuariki, the set of the currents, the shape a swell takes a day before its storm.</em></p>\n<p>Whenever you can see the sky or feel the open swell, you know your true heading and rough position; you and any vessel you guide are never lost under open sky, and you can estimate the time to the nearest charted landfall. Sealed under fog, you can still navigate by current and swell with a Wisdom (Survival) check. Once per day you may recall a memorized star-path to a place you have personally sailed, granting your vessel advantage on navigation checks for that leg.</p>\n<p><strong>Signature kit:</strong> A knotted-cord stick-chart of waters you have sailed, a pierced star-glass, and a pouch of current-marked shells.</p>\n<p><strong>Voyage Mark:</strong> <em>You're the crewmate the captain wakes when the stars go out.</em></p>\n<p class=\"notes\"><em>Sea Rating (Wayfinder — Star-Navigator), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Wayfinder",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srfwayfinder0000"
+}

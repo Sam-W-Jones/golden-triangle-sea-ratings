@@ -1,0 +1,47 @@
+{
+  "_id": "srfhelmsman00000",
+  "name": "Hand on the Oar (Helmsman)",
+  "type": "feat",
+  "img": "icons/svg/direction.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>Anyone can steer in open water. You steer where others wreck — through coral teeth, narrows, surf, and the heart of the squall.</em></p>\n<p>You have advantage on checks to steer or maneuver a vessel through hazardous water — reefs, surf, narrows, ice, or storm. Once per scene, when you or a vessel you are personally helming fails such a check, you may choose to succeed instead. When a vessel you helm would take collision or grounding damage that you partly steered out of, that damage is halved.</p>\n<p><strong>Signature kit:</strong> A sharkskin-wrapped steering-oar grip, and a luck-charm you tie to the tiller.</p>\n<p><strong>Voyage Mark:</strong> <em>You've run a hull through a gap others swore was solid coral — and you'd do it again, faster.</em></p>\n<p class=\"notes\"><em>Sea Rating (Helmsman — Reef-Runner), a Golden Triangle seafaring specialty taken alongside your background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "Sea Rating: Helmsman",
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": ""
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srfhelmsman00000"
+}

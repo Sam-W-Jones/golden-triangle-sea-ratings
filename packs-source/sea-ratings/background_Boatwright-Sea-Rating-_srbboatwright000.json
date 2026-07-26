@@ -1,0 +1,74 @@
+{
+  "_id": "srbboatwright000",
+  "name": "Boatwright (Sea Rating)",
+  "type": "background",
+  "img": "icons/svg/obelisk.svg",
+  "system": {
+    "description": {
+      "value": "<p><em>You know a hull the way a healer knows a body — every joint, every strain, every place the sea is working to come in.</em></p>\n<p><strong>Tool Proficiencies:</strong> Carpenter's tools</p>\n<p><strong>Equipment:</strong> A set of carpenter's tools, a caulking iron, and a billet of seasoned wood you swear came from a lucky hull.</p>\n<h3>Feature: Keep Her Afloat</h3>\n<p>Given an hour and materials, you can repair a damaged vessel or seal a hull breach well enough to stop a sinking. A short inspection tells you a vessel's seaworthiness, age, make, and hidden damage. Given a day and salvage, you can build a serviceable raft or small boat from wreckage. In a pinch, you can jury-rig a critical repair at sea with a successful tools check.</p>\n<p><strong>Voyage Mark:</strong> <em>You have a name for every ship you've sailed, and you grieve the ones that went down like kin.</em></p>\n<p class=\"notes\"><em>A Sea Rating — the rated craft a mariner of the Golden Triangle brings to a crew. Design note: a Sea Rating grants its feature and one tool proficiency only (no bonus skills); at most tables it is taken alongside a standard background.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "The Golden Triangle"
+    },
+    "identifier": "sea-rating-boatwright",
+    "advancement": [
+      {
+        "_id": "adgboatwright000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.golden-triangle-sea-ratings.sea-ratings.Item.srfboatwright000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Rating Feature",
+        "icon": "",
+        "classRestriction": ""
+      },
+      {
+        "_id": "adtboatwright000",
+        "type": "Trait",
+        "configuration": {
+          "grants": [
+            "tool:carpenter"
+          ],
+          "choices": [],
+          "allowReplacements": false,
+          "mode": "default"
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": "Tool Proficiency",
+        "icon": "",
+        "classRestriction": ""
+      }
+    ],
+    "startingEquipment": [],
+    "wealth": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12",
+    "createdTime": 1784658054782,
+    "modifiedTime": 1784658054782,
+    "lastModifiedBy": "genesisbuilder00"
+  },
+  "_key": "!items!srbboatwright000"
+}
